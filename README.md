@@ -27,4 +27,3 @@ Runtime is about 30 seconds. Random seed 42 is used everywhere, so results are t
 | Model B: random forest | Section 5 |
 | Comparison at default cutoff | Section 6 |
 | Adjusted cutoffs (final comparison) | Section 7 |
-| AI prompts | `ai/prompts/` |
